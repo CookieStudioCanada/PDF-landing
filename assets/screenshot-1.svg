@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 606" fill="none">
+  <rect width="280" height="606" fill="#F7F8FA"/>
+  <!-- Status bar -->
+  <rect width="280" height="44" fill="#FFFFFF"/>
+  <text x="20" y="28" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">9:41</text>
+  <!-- Header -->
+  <rect y="44" width="280" height="56" fill="#FFFFFF"/>
+  <text x="20" y="78" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="22" font-weight="800">Documents</text>
+  <rect x="230" y="62" width="32" height="32" rx="8" fill="#EEF0F4"/>
+  <text x="242" y="82" fill="#4A7CFF" font-family="system-ui" font-size="16">+</text>
+  <!-- Search -->
+  <rect x="16" y="108" width="248" height="40" rx="10" fill="#EEF0F4"/>
+  <text x="44" y="133" fill="#98A2B3" font-family="Inter,system-ui,sans-serif" font-size="14">Search documents...</text>
+  <!-- Doc items -->
+  <rect x="16" y="164" width="248" height="72" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="28" y="180" width="40" height="40" rx="10" fill="rgba(74,124,255,0.1)"/>
+  <text x="48" y="206" fill="#4A7CFF" font-family="system-ui" font-size="18">=Ä</text>
+  <text x="80" y="196" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Annual Report.pdf</text>
+  <text x="80" y="214" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="12">12 pages · 2.4 MB</text>
+  <rect x="16" y="248" width="248" height="72" rx="14" fill="rgba(74,124,255,0.06)" stroke="rgba(74,124,255,0.2)" stroke-width="1.5"/>
+  <rect x="28" y="264" width="40" height="40" rx="10" fill="rgba(74,124,255,0.15)"/>
+  <text x="48" y="290" fill="#4A7CFF" font-family="system-ui" font-size="18">=Ä</text>
+  <text x="80" y="280" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Contract Draft.pdf</text>
+  <text x="80" y="298" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="12">8 pages · 1.1 MB</text>
+  <rect x="16" y="332" width="248" height="72" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="28" y="348" width="40" height="40" rx="10" fill="rgba(74,124,255,0.1)"/>
+  <text x="48" y="374" fill="#4A7CFF" font-family="system-ui" font-size="18">=Ä</text>
+  <text x="80" y="364" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Meeting Notes.pdf</text>
+  <text x="80" y="382" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="12">4 pages · 540 KB</text>
+  <rect x="16" y="416" width="248" height="72" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="28" y="432" width="40" height="40" rx="10" fill="rgba(74,124,255,0.1)"/>
+  <text x="48" y="458" fill="#4A7CFF" font-family="system-ui" font-size="18">=Ä</text>
+  <text x="80" y="448" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600">Invoice Q4.pdf</text>
+  <text x="80" y="466" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="12">2 pages · 320 KB</text>
+  <!-- Tab bar -->
+  <rect y="542" width="280" height="64" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <text x="50" y="578" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">Files</text>
+  <text x="140" y="578" fill="#98A2B3" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="middle">Recent</text>
+  <text x="230" y="578" fill="#98A2B3" font-family="Inter,system-ui,sans-serif" font-size="11" text-anchor="middle">Settings</text>
+</svg>

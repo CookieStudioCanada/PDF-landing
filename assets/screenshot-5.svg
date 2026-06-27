@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 606" fill="none">
+  <rect width="280" height="606" fill="#F7F8FA"/>
+  <rect width="280" height="44" fill="#FFFFFF"/>
+  <text x="20" y="28" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">9:41</text>
+  <rect y="44" width="280" height="48" fill="#FFFFFF"/>
+  <text x="48" y="74" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="15">ê Back</text>
+  <text x="140" y="74" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Share</text>
+  <!-- Success state -->
+  <circle cx="140" cy="160" r="48" fill="rgba(18,183,106,0.1)"/>
+  <text x="140" y="172" fill="#12B76A" font-family="system-ui" font-size="40" text-anchor="middle"></text>
+  <text x="140" y="230" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="18" font-weight="700" text-anchor="middle">Ready to share</text>
+  <text x="140" y="254" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="14" text-anchor="middle">Merged.pdf ∑ 24 pages</text>
+  <!-- Share options -->
+  <rect x="20" y="290" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <circle cx="52" cy="318" r="18" fill="#007AFF"/>
+  <text x="52" y="323" fill="#FFFFFF" font-family="system-ui" font-size="14" text-anchor="middle">ó</text>
+  <text x="80" y="324" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600">AirDrop</text>
+  <rect x="20" y="358" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <circle cx="52" cy="386" r="18" fill="#34C759"/>
+  <text x="52" y="391" fill="#FFFFFF" font-family="system-ui" font-size="14" text-anchor="middle">	</text>
+  <text x="80" y="392" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600">Mail</text>
+  <rect x="20" y="426" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <circle cx="52" cy="454" r="18" fill="#FF9500"/>
+  <text x="52" y="459" fill="#FFFFFF" font-family="system-ui" font-size="14" text-anchor="middle">=¨</text>
+  <text x="80" y="460" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600">Messages</text>
+  <rect x="20" y="494" width="240" height="56" rx="14" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <circle cx="52" cy="522" r="18" fill="#4A7CFF"/>
+  <text x="52" y="527" fill="#FFFFFF" font-family="system-ui" font-size="14" text-anchor="middle">=¡</text>
+  <text x="80" y="528" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="600">Save to Files</text>
+</svg>

@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 606" fill="none">
+  <rect width="280" height="606" fill="#F7F8FA"/>
+  <rect width="280" height="44" fill="#FFFFFF"/>
+  <text x="20" y="28" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">9:41</text>
+  <rect y="44" width="280" height="48" fill="#FFFFFF"/>
+  <text x="48" y="74" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="15">ê Back</text>
+  <text x="140" y="74" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Split PDF</text>
+  <!-- Document preview -->
+  <rect x="40" y="108" width="200" height="260" rx="12" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="52" y="120" width="176" height="220" rx="6" fill="#EEF0F4"/>
+  <!-- Page lines -->
+  <rect x="64" y="140" width="120" height="8" rx="4" fill="#D0D5DD"/>
+  <rect x="64" y="156" width="152" height="6" rx="3" fill="#E4E7EC"/>
+  <rect x="64" y="168" width="140" height="6" rx="3" fill="#E4E7EC"/>
+  <rect x="64" y="180" width="148" height="6" rx="3" fill="#E4E7EC"/>
+  <rect x="64" y="200" width="100" height="8" rx="4" fill="#D0D5DD"/>
+  <rect x="64" y="216" width="152" height="6" rx="3" fill="#E4E7EC"/>
+  <rect x="64" y="228" width="130" height="6" rx="3" fill="#E4E7EC"/>
+  <!-- Split line -->
+  <line x1="40" y1="238" x2="240" y2="238" stroke="#4A7CFF" stroke-width="2" stroke-dasharray="6 4"/>
+  <circle cx="140" cy="238" r="14" fill="#4A7CFF"/>
+  <text x="140" y="243" fill="#FFFFFF" font-family="system-ui" font-size="14" text-anchor="middle"></text>
+  <!-- Page selection -->
+  <text x="20" y="400" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700">Select pages to extract</text>
+  <rect x="20" y="416" width="56" height="56" rx="10" fill="rgba(74,124,255,0.15)" stroke="#4A7CFF" stroke-width="2"/>
+  <text x="48" y="450" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">1</text>
+  <rect x="84" y="416" width="56" height="56" rx="10" fill="rgba(74,124,255,0.15)" stroke="#4A7CFF" stroke-width="2"/>
+  <text x="112" y="450" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">2</text>
+  <rect x="148" y="416" width="56" height="56" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <text x="176" y="450" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">3</text>
+  <rect x="212" y="416" width="56" height="56" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <text x="240" y="450" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="600" text-anchor="middle">4</text>
+  <!-- Split button -->
+  <rect x="40" y="500" width="200" height="52" rx="26" fill="#4A7CFF"/>
+  <text x="140" y="532" fill="#FFFFFF" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Split Selected Pages</text>
+</svg>

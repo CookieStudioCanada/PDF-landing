@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w.org/2000/svg" viewBox="0 0 140 32" fill="none" aria-hidden="true">
+  <rect x="0" y="4" width="24" height="24" rx="6" fill="#4A7CFF"/>
+  <path d="M6 10h8l3 3v7a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 20V11.5A1.5 1.5 0 0 1 6 10z" fill="white" fill-opacity="0.95"/>
+  <path d="M14 10v3h3" stroke="white" stroke-width="1" stroke-linecap="round" fill="none"/>
+  <text x="12" y="18.5" text-anchor="middle" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="5" font-weight="700">PDF</text>
+  <text x="34" y="22" fill="currentColor" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700" letter-spacing="-0.02em">PDF Editor</text>
+</svg>

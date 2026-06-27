@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 606" fill="none">
+  <rect width="280" height="606" fill="#F7F8FA"/>
+  <rect width="280" height="44" fill="#FFFFFF"/>
+  <text x="20" y="28" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">9:41</text>
+  <!-- Nav -->
+  <rect y="44" width="280" height="48" fill="#FFFFFF"/>
+  <text x="48" y="74" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="15">ê Back</text>
+  <text x="140" y="74" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Merge PDFs</text>
+  <!-- Instructions -->
+  <text x="140" y="120" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="14" text-anchor="middle">Select files to merge</text>
+  <!-- PDF cards -->
+  <rect x="24" y="140" width="110" height="140" rx="16" fill="#FFFFFF" stroke="#4A7CFF" stroke-width="2"/>
+  <rect x="36" y="156" width="86" height="100" rx="8" fill="#EEF0F4"/>
+  <text x="79" y="210" fill="#4A7CFF" font-family="system-ui" font-size="28" text-anchor="middle">=ƒ</text>
+  <text x="79" y="258" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" text-anchor="middle">Report.pdf</text>
+  <rect x="146" y="140" width="110" height="140" rx="16" fill="#FFFFFF" stroke="#4A7CFF" stroke-width="2"/>
+  <rect x="158" y="156" width="86" height="100" rx="8" fill="#EEF0F4"/>
+  <text x="201" y="210" fill="#4A7CFF" font-family="system-ui" font-size="28" text-anchor="middle">=ƒ</text>
+  <text x="201" y="258" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600" text-anchor="middle">Appendix.pdf</text>
+  <!-- Plus icon -->
+  <circle cx="140" cy="210" r="18" fill="#4A7CFF"/>
+  <text x="140" y="216" fill="#FFFFFF" font-family="system-ui" font-size="20" font-weight="700" text-anchor="middle">+</text>
+  <!-- Arrow -->
+  <path d="M140 300 L140 340" stroke="#98A2B3" stroke-width="2" stroke-dasharray="4 4"/>
+  <polygon points="140,348 134,338 146,338" fill="#98A2B3"/>
+  <!-- Result preview -->
+  <rect x="40" y="360" width="200" height="120" rx="16" fill="rgba(18,183,106,0.08)" stroke="rgba(18,183,106,0.3)" stroke-width="1.5"/>
+  <rect x="56" y="376" width="168" height="72" rx="8" fill="#FFFFFF"/>
+  <text x="140" y="420" fill="#12B76A" font-family="system-ui" font-size="32" text-anchor="middle"></text>
+  <text x="140" y="462" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="14" font-weight="700" text-anchor="middle">Merged.pdf</text>
+  <!-- Merge button -->
+  <rect x="40" y="510" width="200" height="52" rx="26" fill="#4A7CFF"/>
+  <text x="140" y="542" fill="#FFFFFF" font-family="Inter,system-ui,sans-serif" font-size="16" font-weight="700" text-anchor="middle">Merge Documents</text>
+</svg>

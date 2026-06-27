@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 606" fill="none">
+  <rect width="280" height="606" fill="#F7F8FA"/>
+  <rect width="280" height="44" fill="#FFFFFF"/>
+  <text x="20" y="28" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="12" font-weight="600">9:41</text>
+  <rect y="44" width="280" height="48" fill="#FFFFFF"/>
+  <text x="48" y="74" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="15"> Back</text>
+  <text x="140" y="74" fill="#101828" font-family="Inter,system-ui,sans-serif" font-size="17" font-weight="700" text-anchor="middle">Reorder Pages</text>
+  <text x="140" y="108" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="13" text-anchor="middle">Drag to rearrange</text>
+  <!-- Page thumbnails grid -->
+  <rect x="20" y="124" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="28" y="132" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="56" y="178" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">1</text>
+  <rect x="104" y="124" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="112" y="132" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="140" y="178" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">2</text>
+  <rect x="188" y="124" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="196" y="132" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="224" y="178" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">3</text>
+  <!-- Dragging page -->
+  <rect x="20" y="240" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#4A7CFF" stroke-width="2" opacity="0.9" transform="translate(84, -20) rotate(3)"/>
+  <rect x="28" y="248" width="56" height="72" rx="4" fill="rgba(74,124,255,0.1)" transform="translate(84, -20) rotate(3)"/>
+  <text x="56" y="294" fill="#4A7CFF" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="700" text-anchor="middle" transform="translate(84, -20) rotate(3)">4</text>
+  <rect x="104" y="240" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="112" y="248" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="140" y="294" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">5</text>
+  <rect x="188" y="240" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="196" y="248" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="224" y="294" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">6</text>
+  <rect x="20" y="356" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="28" y="364" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="56" y="410" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">7</text>
+  <rect x="104" y="356" width="72" height="96" rx="10" fill="#FFFFFF" stroke="#EEF0F4" stroke-width="1"/>
+  <rect x="112" y="364" width="56" height="72" rx="4" fill="#EEF0F4"/>
+  <text x="140" y="410" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="11" font-weight="600" text-anchor="middle">8</text>
+  <!-- Drag handle hint -->
+  <rect x="20" y="480" width="240" height="44" rx="12" fill="#EEF0F4"/>
+  <text x="140" y="507" fill="#667085" font-family="Inter,system-ui,sans-serif" font-size="13" text-anchor="middle">a  Hold and drag to reorder</text>
+  <!-- Save button -->
+  <rect x="40" y="544" width="200" height="48" rx="24" fill="#4A7CFF"/>
+  <text x="140" y="574" fill="#FFFFFF" font-family="Inter,system-ui,sans-serif" font-size="15" font-weight="700" text-anchor="middle">Save Order</text>
+</svg>
